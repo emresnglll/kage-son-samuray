@@ -1,0 +1,29 @@
+KAGE: SON SAMURAY — FINAL APK OLUŞTURMA REHBERİ
+===============================================
+
+Bu ZIP paketi, oyunun son halini (5 mekan, 4 ana boss + alt komutanlar,
+5 karakter, silah/zırh/karakter geliştirme, EXP + Gölge Özü,
+seviyeye göre açılan kılıç & tekme komboları, Antrenman Dojo'su,
+hareketli sanal joystick ve Yoitrax - Warrior fon müziği) içerir.
+
+YÖNTEM 1: GITHUB ACTIONS İLE ÜCRETSİZ BULUTTA OTOMATİK APK (PC Gerekmez!)
+1. GitHub'da ücretsiz yeni bir repo (depo) oluştur.
+2. Bu ZIP'in içindeki TÜM dosya ve klasörleri (.github klasörü dahil!)
+   repona yükle (upload / git push).
+3. GitHub'da üstteki "Actions" sekmesine gir.
+4. "Build KAGE Android APK" iş akışı otomatik çalışır (~2-3 dakika).
+5. İşlem yeşil tik olunca içine tıkla ve alttaki
+   "KAGE-Son-Samuray-APK" dosyasını (.apk) indirip Android telefonuna kur!
+
+YÖNTEM 2: PWABUILDER İLE KOD YAZMADAN APK (~2 dk)
+1. 'www' klasörünün içindekileri Netlify Drop (https://app.netlify.com/drop)
+   veya GitHub Pages'e yükle.
+2. Çıkan HTTPS bağlantısını https://www.pwabuilder.com adresine yapıştır.
+3. "Package For Stores" -> "Android" seçip imzalı .apk dosyanı indir.
+
+YÖNTEM 3: BİLGİSAYARDA ANDROID STUDIO + CAPACITOR
+1. Node.js ve Android Studio kurulu bilgisayarda bu klasörde çalıştır:
+   npm install
+   npx cap add android
+   npx cap open android
+2. Android Studio -> Build -> Build Bundle(s) / APK(s) -> Build APK(s).

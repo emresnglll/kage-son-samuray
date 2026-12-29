@@ -1,0 +1,10 @@
+{
+  "appId": "com.kage.sonsamuray",
+  "appName": "KAGE: Son Samuray",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#07080d",
+    "allowMixedContent": true
+  }
+}
